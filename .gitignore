@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+out1/
+out2/
+kit.tgz
+news-image-20261204-kit/
+kit-check.txt
